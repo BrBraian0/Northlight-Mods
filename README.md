@@ -11,15 +11,15 @@ A lista abaixo é atualizada sozinha a cada 3 horas com os mods publicados no Th
 <!-- MODS:START -->
 | Mod | Versão | Descrição | Downloads | Atualizado |
 |---|---|---|---|---|
-| [Gemwright](https://thunderstore.io/c/valheim/p/Northlight/Gemwright/) | 0.33.0 | Original gems and sockets for your gear: mine shards, craft gems at the altar, open sockets, awaken resonances. | 70 | 2026-12-24 |
+| [Gemwright](https://thunderstore.io/c/valheim/p/Northlight/Gemwright/) | 0.35.0 | Original gems and sockets for your gear: mine shards, craft gems at the altar, open sockets, awaken resonances. | 82 | 2026-12-25 |
 | [WhisperArsenal](https://thunderstore.io/c/valheim/p/Northlight/WhisperArsenal/) | 1.23.0 | BETA, not balanced: 32 elemental weapons (staffs, swords, maces, bows, crossbows, daggers, shields) with custom models and effects. Balance them yourself via F1 or Gale config. EN/PT-BR. | 114 | 2026-12-23 |
 | [Overrun](https://thunderstore.io/c/valheim/p/Northlight/Overrun/) | 1.6.0 | Dense, biome-aware grass: tall and short blades mixed, per-biome colors, grass in every biome, light saturation and an in-game F8 panel (Low/Medium/Max/Custom) with performance options. | 67 | 2026-12-11 |
 | [WagonsAndMounts](https://thunderstore.io/c/valheim/p/Northlight/WagonsAndMounts/) | 0.1.0 | Wagon workbench, craftable wheels/bed/shafts and three animal-drawn wagons (boar, wolf and a 4-wheel lox wagon). Hitch tamed animals, they follow you in a caravan. Early test, singleplayer, texts in Portuguese. | 49 | 2026-12-10 |
-| [ValheimCelShading](https://thunderstore.io/c/valheim/p/Northlight/ValheimCelShading/) | 1.3.0 | Anime/cel shading look for terrain, characters, animals and plants, with vanilla sky and water. Performance modes Max FPS, Ultra and Auto give more FPS than vanilla. Ctrl+F8 toggles it in game. EN/PT-BR. | 99 | 2026-12-09 |
-| [WhisperOfTheWorld](https://thunderstore.io/c/valheim/p/Northlight/WhisperOfTheWorld/) | 0.9.1 | The world itself gives you quests: a 160-quest campaign, dungeons that become quests, a world that remembers you, living contracts and revenge on the creature that killed you. No NPCs. Beta, singleplayer. | 180 | 2026-12-08 |
-| [Northlight](https://thunderstore.io/c/valheim/p/Northlight/Northlight/) | 0.9.1 | Valheim photo mode with free camera, lens presets, depth of field, lighting, color controls and weather environments. Works client-only or with optional server rules. | 275 | 2026-12-08 |
+| [ValheimCelShading](https://thunderstore.io/c/valheim/p/Northlight/ValheimCelShading/) | 1.3.0 | Anime/cel shading look for terrain, characters, animals and plants, with vanilla sky and water. Performance modes Max FPS, Ultra and Auto give more FPS than vanilla. Ctrl+F8 toggles it in game. EN/PT-BR. | 100 | 2026-12-09 |
+| [WhisperOfTheWorld](https://thunderstore.io/c/valheim/p/Northlight/WhisperOfTheWorld/) | 0.9.1 | The world itself gives you quests: a 160-quest campaign, dungeons that become quests, a world that remembers you, living contracts and revenge on the creature that killed you. No NPCs. Beta, singleplayer. | 183 | 2026-12-08 |
+| [Northlight](https://thunderstore.io/c/valheim/p/Northlight/Northlight/) | 0.9.1 | Valheim photo mode with free camera, lens presets, depth of field, lighting, color controls and weather environments. Works client-only or with optional server rules. | 277 | 2026-12-08 |
 | [ValheimLocationRestorer](https://thunderstore.io/c/valheim/p/Northlight/ValheimLocationRestorer/) | 0.3.2 | Restaura masmorras, ruinas e locais abandonados com os dados originais de geracao, protege bases por bandeiras e roda em ciclos de dias. | 166 | 2026-12-08 |
-| [AdvancedWard](https://thunderstore.io/c/valheim/p/Northlight/AdvancedWard/) | 0.3.2 | Amplia a Ward vanilla com proteção, permissões, armazenamento compartilhado e combustível infinito seletivo. | 107 | 2026-11-16 |
+| [AdvancedWard](https://thunderstore.io/c/valheim/p/Northlight/AdvancedWard/) | 0.3.2 | Amplia a Ward vanilla com proteção, permissões, armazenamento compartilhado e combustível infinito seletivo. | 108 | 2026-11-16 |
 <!-- MODS:END -->
 
 ## Como instalar
